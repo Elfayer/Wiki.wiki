@@ -5,3 +5,7 @@ https://flukeout.github.io/
 https://flexboxfroggy.com/
 
 http://cssgridgarden.com/
+
+DDD:
+
+https://github.com/cosmicpython/book
