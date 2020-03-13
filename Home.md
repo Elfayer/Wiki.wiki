@@ -9,3 +9,9 @@ http://cssgridgarden.com/
 DDD:
 
 https://github.com/cosmicpython/book
+
+Bloggers:
+
+https://kentcdodds.com
+
+https://overreacted.io
