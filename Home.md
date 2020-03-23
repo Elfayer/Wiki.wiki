@@ -19,6 +19,7 @@ https://github.com/cosmicpython/book
 ## Legacy code and Refactoring
 
 https://understandlegacycode.com/blog/avoid-rewriting-a-legacy-system-from-scratch-by-strangling-it/
+https://refactoring.guru/
 
 ## Bloggers
 
