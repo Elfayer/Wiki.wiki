@@ -1,33 +1,22 @@
 ## Front-End learning games
-
-https://flukeout.github.io/
-
-https://flexboxfroggy.com/
-
-http://cssgridgarden.com/
+- https://flukeout.github.io/
+- https://flexboxfroggy.com/
+- http://cssgridgarden.com/
 
 ## Architecture
-
-https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/
-
-https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
+- https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/
+- https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 
 ## DDD
-
-https://github.com/cosmicpython/book
+- https://github.com/cosmicpython/book
 
 ## Legacy code and Refactoring
-
-https://understandlegacycode.com/blog/avoid-rewriting-a-legacy-system-from-scratch-by-strangling-it/
-
-https://refactoring.guru/
+- https://understandlegacycode.com/blog/avoid-rewriting-a-legacy-system-from-scratch-by-strangling-it/
+- https://refactoring.guru/
 
 ## Bloggers
-
-https://kentcdodds.com
-
-https://overreacted.io
+- https://kentcdodds.com
+- https://overreacted.io
 
 ## UI kits
-
-www.heropatterns.com
+- www.heropatterns.com
