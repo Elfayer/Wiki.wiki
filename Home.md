@@ -20,3 +20,6 @@
 
 ## UI kits
 - www.heropatterns.com
+
+## Others
+https://ts.chibicode.com/generics
