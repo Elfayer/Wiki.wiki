@@ -21,5 +21,8 @@
 ## UI kits
 - www.heropatterns.com
 
+## Vue internals
+- https://skyronic.com/2016/12/vue-js-internals-how-computed-properties-work/
+
 ## Others
 https://ts.chibicode.com/generics
