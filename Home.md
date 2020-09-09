@@ -28,3 +28,4 @@
 
 ## Others
 https://ts.chibicode.com/generics
+https://www.conventionalcommits.org/
