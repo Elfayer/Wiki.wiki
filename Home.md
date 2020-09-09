@@ -1,4 +1,4 @@
-## Front-End learning games
+## CSS learning games
 - https://flukeout.github.io/
 - https://flexboxfroggy.com/
 - http://cssgridgarden.com/
