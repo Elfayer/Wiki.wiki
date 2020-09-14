@@ -7,7 +7,7 @@
 - https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/
 - https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 - http://www.dossier-andreas.net/software_architecture/ports_and_adapters.html
-- https://medium.com/javascript-in-plain-english/building-vue-enterprise-application-part-0-overture-6d41bea14236
+- https://medium.com/javascript-in-plain-english/building-vue-enterprise-application-part-0-overture-6d41bea14236 (https://github.com/soloschenko-grigoriy/vue-vuex-ts)
 
 ## DDD
 - https://github.com/cosmicpython/book
