@@ -26,6 +26,16 @@
 ## Vue internals
 - https://skyronic.com/2016/12/vue-js-internals-how-computed-properties-work/
 
+## Security
+- https://www.root-me.org
+
 ## Others
 https://ts.chibicode.com/generics
 https://www.conventionalcommits.org/
+
+## Books to read
+- Clean Code (Robert C. Martin)
+- Refactoring (Martin Fowler)
+- Working effectively with legacy code (Michael C. Feathers)
+- Test Driven Development (Kent Beck)
+- Domain Driven Design (Eric Evans)
