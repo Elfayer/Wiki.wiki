@@ -30,8 +30,9 @@
 - https://www.root-me.org
 
 ## Others
-https://ts.chibicode.com/generics
-https://www.conventionalcommits.org/
+- https://ts.chibicode.com/generics
+- https://www.conventionalcommits.org/
+- https://threedots.tech/
 
 ## Books to read
 - Clean Code (Robert C. Martin)
