@@ -13,6 +13,7 @@
 - https://github.com/cosmicpython/book
 
 ## Legacy code and Refactoring
+- https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
 - https://understandlegacycode.com/blog/avoid-rewriting-a-legacy-system-from-scratch-by-strangling-it/
 - https://refactoring.guru/
 
