@@ -8,6 +8,7 @@
 - https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 - http://www.dossier-andreas.net/software_architecture/ports_and_adapters.html
 - https://medium.com/javascript-in-plain-english/building-vue-enterprise-application-part-0-overture-6d41bea14236 (https://github.com/soloschenko-grigoriy/vue-vuex-ts)
+- https://wkrzywiec.medium.com/ports-adapters-architecture-on-example-19cab9e93be7
 
 ## DDD
 - https://github.com/cosmicpython/book
@@ -20,6 +21,7 @@
 ## Bloggers
 - https://kentcdodds.com
 - https://overreacted.io
+- https://threedots.tech/
 
 ## UI kits
 - www.heropatterns.com
@@ -33,7 +35,6 @@
 ## Others
 - https://ts.chibicode.com/generics
 - https://www.conventionalcommits.org/
-- https://threedots.tech/
 
 ## Books to read
 - Clean Code (Robert C. Martin)
