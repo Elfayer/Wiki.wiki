@@ -10,9 +10,6 @@
 - https://medium.com/javascript-in-plain-english/building-vue-enterprise-application-part-0-overture-6d41bea14236 (https://github.com/soloschenko-grigoriy/vue-vuex-ts)
 - https://wkrzywiec.medium.com/ports-adapters-architecture-on-example-19cab9e93be7
 
-## DDD
-- https://github.com/cosmicpython/book
-
 ## Legacy code and Refactoring
 - https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
 - https://understandlegacycode.com/blog/avoid-rewriting-a-legacy-system-from-scratch-by-strangling-it/
@@ -42,3 +39,4 @@
 - Working effectively with legacy code (Michael C. Feathers)
 - Test Driven Development (Kent Beck)
 - Domain Driven Design (Eric Evans)
+- https://github.com/cosmicpython/book
