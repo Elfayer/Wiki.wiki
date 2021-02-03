@@ -35,8 +35,9 @@
 
 ## Books to read
 - Clean Code (Robert C. Martin)
-- Refactoring (Martin Fowler)
 - Working effectively with legacy code (Michael C. Feathers)
 - Test Driven Development (Kent Beck)
+- Refactoring (Martin Fowler)
 - Domain Driven Design (Eric Evans)
 - https://github.com/cosmicpython/book
+- Patterns of Enterprise Application Architecture (Martin Fowler)
