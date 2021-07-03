@@ -35,7 +35,8 @@
 - https://a11y.coffee/
 
 ## Books to read
-- [ ] Clean Code (Robert C. Martin)
+- [x] Clean Code (Robert C. Martin)
+- [x] Clean Architecture (Robert C. Martin)
 - [ ] Working effectively with legacy code (Michael C. Feathers)
 - [ ] Test Driven Development (Kent Beck)
 - [ ] Refactoring (Martin Fowler)
