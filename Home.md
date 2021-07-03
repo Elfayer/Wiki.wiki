@@ -41,6 +41,6 @@
 - [ ] Test Driven Development (Kent Beck)
 - [ ] Refactoring (Martin Fowler)
 - [ ] Domain Driven Design (Eric Evans)
-- [ ] Implementing Domain-Driven Design (Vaughn Vernon)
+- [ ] Implementing Domain-Driven Design (Vaughn Vernon) / DDD Distilled (shorter version)
 - [ ] https://github.com/cosmicpython/book
 - [ ] Patterns of Enterprise Application Architecture (Martin Fowler)
