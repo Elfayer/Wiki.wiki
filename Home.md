@@ -35,11 +35,11 @@
 - https://a11y.coffee/
 
 ## Books to read
-- Clean Code (Robert C. Martin)
-- Working effectively with legacy code (Michael C. Feathers)
-- Test Driven Development (Kent Beck)
-- Refactoring (Martin Fowler)
-- Domain Driven Design (Eric Evans)
-- Implementing Domain-Driven Design (Vaughn Vernon)
-- https://github.com/cosmicpython/book
-- Patterns of Enterprise Application Architecture (Martin Fowler)
+- [ ] Clean Code (Robert C. Martin)
+- [ ] Working effectively with legacy code (Michael C. Feathers)
+- [ ] Test Driven Development (Kent Beck)
+- [ ] Refactoring (Martin Fowler)
+- [ ] Domain Driven Design (Eric Evans)
+- [ ] Implementing Domain-Driven Design (Vaughn Vernon)
+- [ ] https://github.com/cosmicpython/book
+- [ ] Patterns of Enterprise Application Architecture (Martin Fowler)
