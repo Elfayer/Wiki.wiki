@@ -8,6 +8,9 @@
 - https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 - http://www.dossier-andreas.net/software_architecture/ports_and_adapters.html
 - https://medium.com/javascript-in-plain-english/building-vue-enterprise-application-part-0-overture-6d41bea14236 (https://github.com/soloschenko-grigoriy/vue-vuex-ts)
+
+## DDD
+- https://blog.engineering.publicissapient.fr/2018/06/25/craft-les-patterns-tactiques-du-ddd/
 - https://wkrzywiec.medium.com/ports-adapters-architecture-on-example-19cab9e93be7
 
 ## Legacy code and Refactoring
