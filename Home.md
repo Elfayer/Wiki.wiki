@@ -13,6 +13,9 @@
 - https://blog.engineering.publicissapient.fr/2018/06/25/craft-les-patterns-tactiques-du-ddd/
 - https://wkrzywiec.medium.com/ports-adapters-architecture-on-example-19cab9e93be7
 
+## Testing
+- https://medium.com/rezdy-engineering/dependency-injection-in-react-4c3fb11090d6
+
 ## Legacy code and Refactoring
 - https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
 - https://understandlegacycode.com/blog/avoid-rewriting-a-legacy-system-from-scratch-by-strangling-it/
