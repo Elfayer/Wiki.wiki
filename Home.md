@@ -51,3 +51,4 @@
 - [ ] Implementing Domain-Driven Design (Vaughn Vernon) / DDD Distilled (shorter version)
 - [ ] https://github.com/cosmicpython/book
 - [ ] Patterns of Enterprise Application Architecture (Martin Fowler)
+- [ ] The Mythical Man-Month: Essays on Software Engineering (Fred Brooks)
