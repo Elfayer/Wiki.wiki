@@ -10,6 +10,7 @@
 - https://medium.com/javascript-in-plain-english/building-vue-enterprise-application-part-0-overture-6d41bea14236 (https://github.com/soloschenko-grigoriy/vue-vuex-ts)
 
 ## DDD
+- https://www.domainlanguage.com/ddd/reference/
 - https://blog.engineering.publicissapient.fr/2018/06/25/craft-les-patterns-tactiques-du-ddd/
 - https://wkrzywiec.medium.com/ports-adapters-architecture-on-example-19cab9e93be7
 
