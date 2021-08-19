@@ -40,6 +40,7 @@
 - https://ts.chibicode.com/generics
 - https://www.conventionalcommits.org/
 - https://a11y.coffee/
+- https://neilonsoftware.com/quizzes/are-you-a-dysfunctional-developer/
 
 ## Books to read
 - [x] Clean Code (Robert C. Martin)
