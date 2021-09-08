@@ -53,3 +53,4 @@
 - [ ] https://github.com/cosmicpython/book
 - [ ] Patterns of Enterprise Application Architecture (Martin Fowler)
 - [ ] The Mythical Man-Month: Essays on Software Engineering (Fred Brooks)
+http://www.canonical.org/~kragen/tao-of-programming.html
