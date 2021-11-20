@@ -41,6 +41,7 @@
 - https://www.conventionalcommits.org/
 - https://a11y.coffee/
 - https://neilonsoftware.com/quizzes/are-you-a-dysfunctional-developer/
+- https://hacks.mozilla.org/2018/03/es-modules-a-cartoon-deep-dive/
 
 ## Books to read
 - [x] Clean Code (Robert C. Martin)
