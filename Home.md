@@ -47,11 +47,12 @@
 - [x] Clean Code (Robert C. Martin)
 - [x] Clean Architecture (Robert C. Martin)
 - [ ] Modern C++ Programming with Test-Driven Development
+- [ ] Implementing Domain-Driven Design (Vaughn Vernon)
 - [-] Working effectively with legacy code (Michael C. Feathers)
 - [-] Test Driven Development (Kent Beck)
 - [ ] Refactoring (Martin Fowler)
+- [ ] DDD Distilled (Vaughn Vernon) (shorter version)
 - [ ] Domain Driven Design (Eric Evans)
-- [ ] Implementing Domain-Driven Design (Vaughn Vernon) / DDD Distilled (shorter version)
 - [ ] https://github.com/cosmicpython/book
 - [ ] Patterns of Enterprise Application Architecture (Martin Fowler)
 - [ ] The Mythical Man-Month: Essays on Software Engineering (Fred Brooks)
