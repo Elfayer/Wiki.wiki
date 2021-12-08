@@ -27,8 +27,9 @@
 - https://overreacted.io
 - https://threedots.tech/
 
-## UI kits
+## Design
 - www.heropatterns.com
+- https://uxdesign.cc/ui-cheat-sheet-icon-categories-icon-style-reference-guide-5ea75a254c3b
 
 ## Vue internals
 - https://skyronic.com/2016/12/vue-js-internals-how-computed-properties-work/
