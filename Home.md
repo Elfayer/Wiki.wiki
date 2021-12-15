@@ -49,8 +49,8 @@
 - [x] Clean Architecture (Robert C. Martin)
 - [ ] Modern C++ Programming with Test-Driven Development
 - [ ] Implementing Domain-Driven Design (Vaughn Vernon)
-WIP - [ ] Working effectively with legacy code (Michael C. Feathers)
-WIP - [ ] Test Driven Development (Kent Beck)
+- [ ] 👀 Working effectively with legacy code (Michael C. Feathers)
+- [ ] 👀 Test Driven Development (Kent Beck)
 - [ ] Refactoring (Martin Fowler)
 - [ ] DDD Distilled (Vaughn Vernon) (shorter version)
 - [ ] Domain Driven Design (Eric Evans)
