@@ -13,6 +13,7 @@
 - https://www.domainlanguage.com/ddd/reference/
 - https://blog.engineering.publicissapient.fr/2018/06/25/craft-les-patterns-tactiques-du-ddd/
 - https://wkrzywiec.medium.com/ports-adapters-architecture-on-example-19cab9e93be7
+- https://www.dddcommunity.org/library/vernon_2011/
 
 ## Testing
 - https://medium.com/rezdy-engineering/dependency-injection-in-react-4c3fb11090d6
