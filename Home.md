@@ -38,6 +38,9 @@
 ## Security
 - https://www.root-me.org
 
+## Model View Presenter (MVP)
+- https://www.mechantblog.com/2021/02/clean-architecture-refac-dun-component-pour-utiliser-un-mvp-modelview-presenter/
+
 ## Others
 - https://ts.chibicode.com/generics
 - https://www.conventionalcommits.org/
