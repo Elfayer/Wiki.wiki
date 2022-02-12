@@ -18,6 +18,9 @@
 ## Testing
 - https://medium.com/rezdy-engineering/dependency-injection-in-react-4c3fb11090d6
 
+## Clean Code
+- https://williamdurand.fr/2013/06/03/object-calisthenics/#6-dont-abbreviate
+
 ## Legacy code and Refactoring
 - https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/
 - https://understandlegacycode.com/blog/avoid-rewriting-a-legacy-system-from-scratch-by-strangling-it/
