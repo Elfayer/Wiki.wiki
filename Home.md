@@ -67,3 +67,5 @@
 - [ ] Patterns of Enterprise Application Architecture (Martin Fowler)
 - [ ] The Mythical Man-Month: Essays on Software Engineering (Fred Brooks)
 http://www.canonical.org/~kragen/tao-of-programming.html
+- [ ] A Philosophy of Software Design, 2nd Edition (John Ousterhout)
+- [ ] The Pragmatic Programmer (Thomas David, Hunt Andrew)
