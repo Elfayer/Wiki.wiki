@@ -69,3 +69,4 @@
 http://www.canonical.org/~kragen/tao-of-programming.html
 - [ ] A Philosophy of Software Design, 2nd Edition (John Ousterhout)
 - [ ] The Pragmatic Programmer (Thomas David, Hunt Andrew)
+- [ ] Radical Candor, Kim Scott
